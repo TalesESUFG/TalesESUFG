@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="794" viewBox="0 0 880 794" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" role="img" aria-label="Tales M. GitHub profile card"><rect x="0.5" y="0.5" width="879" height="793" rx="12" fill="#0d1117" stroke="#30363d"/><text x="28.0" y="50.0" font-size="26" fill="#58a6ff" font-weight="700" text-anchor="start" >Tales M.</text>
 <text x="28.0" y="74.0" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start" >CEIA · Software Engineering undergraduate @ UFG</text>
 <text x="28.0" y="110.0" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start" >341 contributions</text>
-<text x="28.0" y="132.0" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start" >2025-12-07 — 2026-12-06</text>
+<text x="28.0" y="132.0" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start" >2025-12-07 — 2026-12-07</text>
 <rect x="253" y="97" width="8" height="8" rx="1.5" fill="#0e4429"/>
 <rect x="264" y="97" width="8" height="8" rx="1.5" fill="#39d353"/>
 <rect x="275" y="97" width="8" height="8" rx="1.5" fill="#39d353"/>
@@ -574,6 +574,7 @@
 <polygon points="276.9,140.4 272.3,143.0 272.3,129.9 276.9,127.3" fill="#003619"/>
 <polygon points="271.2,124.7 276.9,127.3 272.3,129.9 266.6,127.3" fill="#006d32"/>
 <polygon points="281.5,137.8 287.2,140.4 282.6,143.0 276.9,140.4" fill="#21262d" stroke="#0d1117" stroke-width="0.4"/>
+<polygon points="291.8,137.8 297.5,140.4 292.9,143.0 287.2,140.4" fill="#21262d" stroke="#0d1117" stroke-width="0.4"/>
 <polygon points="246.0,140.4 251.7,143.0 247.1,145.6 241.4,143.0" fill="#21262d" stroke="#0d1117" stroke-width="0.4"/>
 <polygon points="256.3,140.4 262.0,143.0 257.4,145.6 251.7,143.0" fill="#21262d" stroke="#0d1117" stroke-width="0.4"/>
 <polygon points="266.6,140.4 272.3,143.0 267.7,145.6 262.0,143.0" fill="#21262d" stroke="#0d1117" stroke-width="0.4"/>
@@ -625,4 +626,4 @@
 <text x="666.0" y="652.0" font-size="12" fill="#c9d1d9" font-weight="normal" text-anchor="start" >HTML 4.3%</text>
 <text x="462.0" y="688.0" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start" >Language share measures code volume, not proficiency.</text>
 <line x1="28" y1="754" x2="852" y2="754" stroke="#30363d"/>
-<text x="28.0" y="776.0" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start" >Updated 06 Dec 2026 · Public GitHub activity · Language shares by code volume</text></svg>
+<text x="28.0" y="776.0" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="start" >Updated 07 Dec 2026 · Public GitHub activity · Language shares by code volume</text></svg>
